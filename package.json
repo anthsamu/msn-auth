@@ -1,0 +1,9 @@
+{
+  "name": "msn-auth",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@tryghost/admin-api": "^1.13.8",
+    "node-fetch": "^3.3.2"
+  }
+}
